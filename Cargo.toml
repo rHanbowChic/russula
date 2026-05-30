@@ -1,0 +1,19 @@
+[package]
+name = "russula_launcher"
+version = "0.1.0"
+description = "DOXXING your enemy with magic!"
+authors = ["Ect07 <ect@vivaldi.net>"]
+edition = "2021"
+
+[lib]
+name = "russula"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[dependencies]
+color-eyre = "0.6.3"
+crossterm = "0.29.0"
+ratatui = "0.30.0"
+ratatui-textarea = "0.9.1"
+regex = "1.12.3"
+md-5 = "0.11.0"
+identitycard = "0.1.7"
